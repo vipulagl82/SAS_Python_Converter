@@ -1,0 +1,24 @@
+# SAS → Python Conversion Pipeline
+# Core UI
+streamlit>=1.35.0
+
+# Data
+pandas>=2.0.0
+numpy>=1.24.0
+
+# LLM providers — install at least one
+anthropic>=0.30.0
+google-genai>=0.8.0          # NEW SDK — replaces google-generativeai
+
+# Optional: old Gemini SDK (fallback)
+# google-generativeai>=0.8.0
+
+# Statistical modelling (for converted proc stubs)
+statsmodels>=0.14.0
+scikit-learn>=1.3.0
+
+# Optional: ANTLR4 (requires Java 11+ separately)
+# antlr4-python3-runtime==4.13.1
+
+# Utilities
+requests>=2.31.0
